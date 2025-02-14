@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>کتابخانه همراه با ذخیره اطلاعات</title>
+  </head>
+  <body>
+    <div class="container">
+      <form id="inputsForm" autocomplete="off">
+        <!-- title -->
+        <div class="inputs">
+          <label for="inputTitle">نام کتاب</label>
+          <input id="inputTitle" type="text" placeholder="نام کتاب" />
+        </div>
+        <!-- author -->
+        <div class="inputs">
+          <label for="inputAuthor">نام نویسنده</label>
+          <input id="inputAuthor" type="text" placeholder="نام نویسنده" />
+        </div>
+        <!-- year -->
+        <div class="inputs">
+          <label for="inputYear">سال انتشار</label>
+          <input id="inputYear" type="number" placeholder="سال انتشار" />
+        </div>
+        <button id="btnSubmitBook" class="btnSubmitBook" type="submit">
+          ثبت کتاب
+        </button>
+      </form>
+
+      <!-- table -->
+      <table id="tblBooks" class="tblBooks">
+        <thead>
+          <tr>
+            <th>نام کتاب</th>
+            <th>نام نویسنده</th>
+            <th>سال انتشار</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
